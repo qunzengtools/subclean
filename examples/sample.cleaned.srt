@@ -1,0 +1,15 @@
+1
+00:00:01,000 --> 00:00:03,160
+Welcome back. Today we clean a messy subtitle file.
+
+2
+00:00:03,200 --> 00:00:05,000
+This cue overlaps the previous one and needs fixing.
+
+3
+00:00:06,000 --> 00:00:08,000
+Styling tags are removed by default.
+
+4
+00:00:09,000 --> 00:00:11,000
+Same line
